@@ -1,0 +1,17 @@
+{
+    "auto_off_delay_seconds": 3600,
+    "api_token": "my-secret-token",
+    "region_id": "cn-south-1",
+    "rules": [
+        {
+            "desc": "RustDesk-EasyTier-TCP",
+            "protocol": "tcp",
+            "multiport": "11010,11011,11012,11013,21114,21115,21116,21117,21118,21119"
+        },
+        {
+            "desc": "RustDesk-EasyTier-UDP",
+            "protocol": "udp",
+            "multiport": "11010,21116"
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+flask
+huaweicloudsdkcore
+huaweicloudsdkvpc
+python-dotenv
+gunicorn

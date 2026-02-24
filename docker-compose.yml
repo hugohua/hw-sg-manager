@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  sg-manager:
+    image: hwcloud-sg-manager:latest
+    build: .
+    container_name: hwcloud-sg-manager
+    restart: unless-stopped
+    ports:
+      - "30032:30032"
+    environment:
+      - AK=${AK}
+      - SK=${SK}
+      - TARGET_SG_ID=${TARGET_SG_ID}
+      - API_TOKEN=${API_TOKEN:-my-secret-token}
+      - AUTO_OFF_DELAY=${AUTO_OFF_DELAY:-3600}
+    env_file:
+      - .env
+    volumes:
+      - ./config.json:/app/config.json:ro

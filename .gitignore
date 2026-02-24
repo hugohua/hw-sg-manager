@@ -1,0 +1,34 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/generated/prisma
+# Next.js build output
+.next/
+out/
+# Build cache
+*.tsbuildinfo
+output
+
+# Logs
+logs/
+*.log
+backups
+python_tts_service2
+public/audio
+tts_venv/
+tts_venv
+reports/
+.DS_Store
+prisma/migrations
+dockers
+other-project-demo
+build-and-export.sh
+data/
+books/
+
+# Serwist Service Worker 构建产物
+public/sw.js
+public/sw.js.map
+public/serwist-*.js
+public/serwist-*.js.map
